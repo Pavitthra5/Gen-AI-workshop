@@ -1,0 +1,8 @@
+streamlit
+langchain_community
+langchain-ollama
+matplotlib
+faiss-cp
+sentence_transformers
+langchain_huggingface
+pypdf
